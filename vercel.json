@@ -1,0 +1,24 @@
+{
+  "rewrites": [
+    {
+      "source": "/ms1/:path*",
+      "destination": "http://13.222.115.10:8000/ms1/:path*"
+    },
+    {
+      "source": "/Course/:path*",
+      "destination": "http://13.222.115.10:8000/Course/:path*"
+    },
+    {
+      "source": "/enrolment/:path*",
+      "destination": "http://13.222.115.10:8000/enrolment/:path*"
+    },
+    {
+      "source": "/Payment/:path*",
+      "destination": "http://13.222.115.10:8000/Payment/:path*"
+    },
+    {
+      "source": "/((?!assets/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
