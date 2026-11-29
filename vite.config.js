@@ -13,19 +13,19 @@ export default defineConfig({
   server: {
     proxy: {
       "/ms1": {
-        target: "http://localhost:8000",
+        target: "http://13.222.115.10:8000",
         changeOrigin: true,
       },
       "/Course": {
-        target: "http://localhost:8000",
+        target: "http://13.222.115.10:8000",
         changeOrigin: true,
       },
       "/enrolment": {
-        target: "http://localhost:8000",
+        target: "http://13.222.115.10:8000",
         changeOrigin: true,
       },
       "/Payment": {
-        target: "http://localhost:8000",
+        target: "http://13.222.115.10:8000",
         changeOrigin: true,
       },
     },
